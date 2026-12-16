@@ -1,0 +1,8 @@
+name: HiveBox_project
+on: push
+jobs:
+  Trying:
+    runs-on: ubuntu-latest
+    steps:
+    - run: echo "this thing is working"
+
