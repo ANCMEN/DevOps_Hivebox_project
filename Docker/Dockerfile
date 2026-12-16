@@ -6,6 +6,7 @@ COPY requirements.txt ../app/requirements.txt
 
 RUN pip install --no-cache-dir --progress-bar off -r requirements.txt
 
+RUN useradd test1
 USER test1
 
 EXPOSE 5000
