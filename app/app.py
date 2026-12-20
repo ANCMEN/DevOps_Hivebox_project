@@ -56,8 +56,8 @@ AVG_TEMP = Gauge("hivebox_average_temperature_celsius", "Last computed average")
 app = Flask(__name__)
 
 _memory_cache = {}
-_valkey = None
-_minio = None
+_valkey = None  # pylint: disable=invalid-name
+_minio = None  # pylint: disable=invalid-name
 
 
 # ---------------------------------------------------------------- backends
