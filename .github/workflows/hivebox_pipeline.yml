@@ -19,7 +19,8 @@ jobs:
     - run: docker run -d --name hb -p 5000:5000 hivebox:test
     - run: curl --retry 10 localhost:5000/version
     - if: always()
-      run: |
-        docker logs hb
-        docker rm -f hivebox:test
+      run: docker rm -f hivebox:test
+    - if: always()
+      run: docker logs hb
+        
         
