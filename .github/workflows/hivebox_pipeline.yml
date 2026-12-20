@@ -20,5 +20,6 @@ jobs:
     - run: curl --retry 10 localhost:5000/version
     - if: always()
       run: |
-        docker rm -f hivebox:test
         docker logs hb
+        docker rm -f hivebox:test
+        
