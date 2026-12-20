@@ -6,8 +6,10 @@ COPY requirements.txt .
 
 RUN pip install --no-cache-dir --progress-bar off -r requirements.txt
 
-RUN useradd test1
-USER test1
+COPY --chown=10001:10001 app.py .
+
+RUN useradd -m test1 -u 10001
+USER 10001
 
 EXPOSE 5000
 
